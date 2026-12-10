@@ -1,196 +1,121 @@
-<h1 align="center">Hi 👋, I'm Amrish Yadav</h1>
 
-<h3 align="center">
-Web Developer • Open Source Enthusiast • IGNOU BCA Student
-</h3>
+<div align="center">
 
-<p align="center">
-Building practical web applications that solve real-world problems.
-</p>
+# 👋 Hi, I'm Amrish Yadav
 
----
+### Web Developer · AI & Automation Builder · IGNOU BCA Student
 
-# 🚀 About Me
+I build practical web applications, developer tools, and automation systems that solve real-world problems.
 
-- 🎓 IGNOU BCA Student
-- 💻 Passionate Full Stack Web Developer
-- 📄 Creator of **CompressDocument**
-- 🤖 Building AI & Automation Projects
-- 🌱 Currently learning React, TypeScript, Python & Firebase
-- ❤️ Love creating useful products for everyone
+[![Portfolio](https://img.shields.io/badge/Portfolio-amrishyadav.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amrishyadav.com)
+[![GitHub](https://img.shields.io/badge/GitHub-amrish369-181717?style=for-the-badge&logo=github)](https://github.com/amrish369)
+[![CompressDocument](https://img.shields.io/badge/Product-CompressDocument-2563EB?style=for-the-badge)](https://compressdocument.in)
+
+</div>
 
 ---
 
-# 🌐 Portfolio
+## 🚀 About Me
 
-🌍 Website  
-https://amrishyadav.com
+- 🎓 Studying **BCA at IGNOU**.
+- 💻 Building full-stack web applications and useful digital products.
+- 📄 Creator of **[CompressDocument](https://compressdocument.in)**.
+- 🎬 Working on **CineRadar** and media automation systems.
+- 🤖 Exploring AI-powered applications, agents, and Android automation.
+- 🧰 I enjoy learning by building, testing, and improving real projects.
 
-📄 CompressDocument  
-https://compressdocument.in
+## 🧩 Featured Projects
 
-💻 GitHub  
-https://github.com/amrish369
+| Project | Description | Technology |
+|---|---|---|
+| [CompressDocument](https://compressdocument.in) | PDF, Image, Document and OCR Toolkit | JavaScript, PDF.js |
+| [Moviel](https://moviel.vercel.app) | Movie and Entertainment Discovery Platform | React, TypeScript, Supabase |
+| [MeetUpChat](https://meetupchat.vercel.app) | Anonymous Video and Text Chat Platform | React, Supabase, WebRTC |
+| [CineRadar Media Engine](https://github.com/amrish369/cineradar-media-engine) | Telegram Media Indexing and Automation | TypeScript, Node.js |
+| [Jarvis AI Android](https://github.com/amrish369/jarvis-ai-android) | AI Voice Assistant for Android | Kotlin, Python, FastAPI |
+| [GroupGrow](https://github.com/amrish369/groupgrow) | Telegram and WhatsApp Community Discovery | Next.js, TypeScript, Supabase |
 
----
+> Project status and features can change. Visit individual repositories for implementation details.
 
-# 🚀 Featured Projects
+## 🛠️ Technologies & Tools
 
-## 📄 CompressDocument
-
-An online document toolkit designed for students, professionals and businesses.
-
-### Features
-
-- PDF Compression
-- Merge PDF
-- Split PDF
-- Unlock PDF
-- Protect PDF
-- Image to PDF
-- PDF to Image
-- Passport Photo Maker
-- Aadhaar Photo Crop
-- PAN Card Crop
-- Image Compression
-- OCR
-- QR Code Generator
-
-🔗 https://compressdocument.in
-
----
-
-## 🎬 Movie Search App
-
-A modern movie discovery platform powered by TMDB.
-
-### Features
-
-- Movie Search
-- Trending Movies
-- Movie Posters
-- Ratings
-- Genres
-- Responsive UI
-
-🔗 https://moviel.vercel.app
-
----
-
-## 💰 Expense Tracker
-
-Track your daily income and expenses.
-
-### Features
-
-- Dashboard
-- Income Management
-- Expense Management
-- Reports
-- Responsive Design
-
-🔗 https://expenses-3d660.web.app
-
----
-
-## 📷 GPS Map Camera
-
-Location-based camera application.
-
-### Features
-
-- GPS Coordinates
-- Address
-- Timestamp
-- Watermark
-- Camera Utility
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-- HTML5
-- CSS3
+**Languages**
 - JavaScript
 - TypeScript
 - Python
+- Kotlin
 - C
+- HTML5 & CSS3
 
-### Frontend
-
+**Frontend**
 - React
+- Next.js
 - Vite
 - Tailwind CSS
-- Shadcn UI
+- shadcn/ui
 
-### Backend
-
-- Firebase
+**Backend & Database**
 - Node.js
 - Express.js
+- FastAPI
+- Supabase
+- PostgreSQL
+- Firebase
 
-### Tools
+**AI & Integrations**
+- AI APIs
+- Telegram Bot API
+- TMDB API
+- WebRTC
 
-- Git
-- GitHub
-- VS Code
+**Platforms & Tools**
+- Git & GitHub
 - Termux
+- Android Studio
 - Figma
+- Cloudflare
+- Vercel
 
----
+## 📊 GitHub Activity
 
-# 📊 GitHub Stats
+<div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=amrish369&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amrish369&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=amrish369&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=amrish369&theme=tokyonight&hide_border=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=amrish369&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amrish369&layout=compact&theme=tokyonight&hide_border=true)
 
----
+</div>
 
-# 🎯 2026 Goals
+## 🎯 2026 Goals
 
-✅ Complete IGNOU BCA
+- [ ] Complete my IGNOU BCA.
+- [ ] Grow CompressDocument into a reliable document toolkit.
+- [ ] Build and launch practical AI-powered web applications.
+- [ ] Improve software engineering, security, testing and system design.
+- [ ] Contribute more to open-source projects.
 
-✅ Build India's Best Document Toolkit
+## 📚 Currently Learning
 
-✅ Create AI Powered Web Applications
+- Secure Full-Stack Development
+- AI Agents and Workflow Automation
+- Backend Architecture and API Security
+- Android Development
+- Cloud Infrastructure
 
-✅ Contribute to Open Source
+## 🤝 Connect With Me
 
-✅ Reach 1000+ GitHub Stars
-
----
-
-# 📫 Connect With Me
-
-🌍 Portfolio
-
-https://amrishyadav.com
-
-💻 GitHub
-
-https://github.com/amrish369
-
-📄 CompressDocument
-
-https://compressdocument.in
-
----
-
-# 💡 Quote
-
-> **"Code with purpose. Build solutions that make people's lives easier."**
+- 🌐 Portfolio: https://amrishyadav.com
+- 📄 CompressDocument: https://compressdocument.in
+- 💻 GitHub: https://github.com/amrish369
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### 💡 Build with purpose. Learn continuously. Ship useful things.
 
-If you like my projects, don't forget to ⭐ Star them.
+**Thanks for visiting my profile! ⭐**
 
 </div>
